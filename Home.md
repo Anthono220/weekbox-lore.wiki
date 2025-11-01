@@ -1,4 +1,4 @@
-# Welcome to Weekbox Lore, the official wiki page for FNF: Weekbox!
+# Welcome!
 
 Here you can find detailed information about characters, stages, songs, and more related to the mod!
 
