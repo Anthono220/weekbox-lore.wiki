@@ -10,10 +10,10 @@ The mod is available exclusively on Gamebanana in regular and Lite versions.
 ## Weeks
 
 ### [Boyfriend](https://github.com/Anthono220/weekbox-lore/wiki/Characters#boyfriend-friday-night-funkin)
-* B-1: Tux (Linux): "Freedom in Antarctica"
+* B-1: [Tux (Linux)](https://github.com/Anthono220/weekbox-lore/wiki/Characters#tux-linux): "Freedom in Antarctica"
 
 ### [Pico](https://github.com/Anthono220/weekbox-lore/wiki/Characters#pico-picos-school-friday-night-funkin)
-* P-1: Eteled (Wii Deleted You): "Guns n' Axes"
+* P-1: [Eteled (Wii Deleted You)](https://github.com/Anthono220/weekbox-lore/wiki/Characters#eteled-wii-deleted-you): "Guns n' Axes"
 
 ## One-offs
 * 1: Boyfriend VS. [Nonexisty (BFDI)](https://github.com/Anthono220/weekbox-lore/wiki/Characters#nonexisty-bfdi): "Exist"
